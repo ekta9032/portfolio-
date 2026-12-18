@@ -14,7 +14,7 @@ A modern, high-performance personal portfolio website built with **React**, **Vi
 - **Featured Projects**:
   - *MERN Task Management App* (Full CRUD, REST APIs, MongoDB, Express, React, Node)
   - *Food Delivery System* (Dynamic menu rendering, responsive mobile-first architecture)
-- **Interactive Contact Section**: Direct 1-click copy for email (`mauryae440@gmail.com`) and phone (`+91-9305776992`), along with a message form.
+- **Interactive Contact Section**: Direct 1-click copy for email (`mauryae440@gmail.com`) and phone, along with a message form.
 - **Printable Resume Modal**: Built-in resume viewer with print & save to PDF functionality.
 - **Vercel Optimized**: Pre-configured `vercel.json` with client-side SPA routing and production asset caching.
 
