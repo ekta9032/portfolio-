@@ -66,7 +66,7 @@ Visit `http://localhost:5173` in your browser.
 ---
 
 ### Method 2: Deploy directly from Terminal using Vercel CLI
-
+ekta-portfolio-ekta-mauryas-projects.vercel.app 
 You can also deploy directly without GitHub using `npx vercel`:
 
 ```bash
